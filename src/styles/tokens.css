@@ -1,0 +1,101 @@
+/* HH Goa 2026 — Design Tokens (Ocean Midnight Palette: #000000, #031019, #2a465c, #316d92, #8d9ea5) */
+:root {
+  /* === Color Palette === */
+  --color-bg:            #031019;
+  --color-surface:       #091724;
+  --color-surface-2:     #122434;
+  --color-surface-3:     #1b3246;
+  --color-border:        #2a465c;
+  --color-border-hover:  #316d92;
+
+  /* Brand */
+  --color-coral:         #316d92;
+  --color-coral-light:   #468cb7;
+  --color-gold:          #316d92;
+  --color-gold-light:    #5296c0;
+  --color-teal:          #8d9ea5;
+  --color-teal-light:    #b3c3cb;
+
+  /* Text */
+  --color-text-primary:   #316d92;
+  --color-text-secondary: #e2ecf0;
+  --color-text-muted:     #8d9ea5;
+
+  /* State */
+  --color-success:       #316d92;
+  --color-error:         #d9534f;
+  --color-warning:       #316d92;
+
+  /* === Gradients === */
+  --gradient-bg: linear-gradient(135deg, #031019 0%, #000000 100%);
+  --gradient-brand: linear-gradient(135deg, #316d92 0%, #8d9ea5 100%);
+  --gradient-teal: linear-gradient(135deg, #2a465c 0%, #8d9ea5 100%);
+  --gradient-card: linear-gradient(145deg, #091724 0%, #122434 100%);
+  --gradient-hero: linear-gradient(180deg, #031019 0%, #091724 50%, #000000 100%);
+
+  /* === Spacing Scale === */
+  --space-1:  4px;
+  --space-2:  8px;
+  --space-3:  12px;
+  --space-4:  16px;
+  --space-5:  20px;
+  --space-6:  24px;
+  --space-8:  32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* === Border Radius === */
+  --radius-sm:  0px;
+  --radius-md:  0px;
+  --radius-lg:  0px;
+  --radius-xl:  0px;
+  --radius-full: 9999px;
+
+  /* === Typography === */
+  --font-ui:      'VT323', monospace;
+  --font-display: 'Playfair Display', serif;
+  --font-hindi:   'Yatra One', system-ui;
+  --font-inter:   'Inter', sans-serif;
+
+  --text-xs:   14px;
+  --text-sm:   16px;
+  --text-base: 20px;
+  --text-md:   24px;
+  --text-lg:   32px;
+  --text-xl:   40px;
+  --text-2xl:  56px;
+  --text-3xl:  72px;
+  --text-4xl:  96px;
+
+  --weight-normal:    400;
+  --weight-medium:    500;
+  --weight-semibold:  600;
+  --weight-bold:      700;
+  --weight-extrabold: 800;
+  --weight-black:     900;
+
+  --leading-tight:  1.0;
+  --leading-snug:   1.2;
+  --leading-normal: 1.4;
+  --leading-relaxed: 1.6;
+
+  /* === Shadows === */
+  --shadow-sm:  4px 4px 0px rgba(0,0,0,0.2);
+  --shadow-md:  6px 6px 0px rgba(0,0,0,0.2);
+  --shadow-lg:  8px 8px 0px rgba(0,0,0,0.2);
+  --shadow-xl:  12px 12px 0px rgba(0,0,0,0.2);
+  --shadow-glow-coral: 4px 4px 0px var(--color-coral);
+  --shadow-glow-gold:  4px 4px 0px var(--color-gold);
+  --shadow-glow-teal:  4px 4px 0px var(--color-gold);
+
+  /* === Transitions === */
+  --transition-fast:   100ms ease;
+  --transition-base:   150ms ease;
+  --transition-slow:   300ms ease;
+  --transition-spring: 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* === Layout === */
+  --max-content-width: 1100px;
+  --header-height:     80px;
+}
